@@ -1,0 +1,6 @@
+{
+  "name": "Frangout",
+  "description": "Delhi-first friendship-circle service for adults aged 22–30, connected to Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+    --font-body: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+    --font-wordmark: "Playfair Display", Georgia, serif;
+  }
+
+  html {
+    font-family: var(--font-body);
+    font-size: 16px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.font-wordmark {
+  font-family: var(--font-wordmark);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Primary Crimson-Magenta Gradient */
+.btn-frangout-primary {
+  background: linear-gradient(135deg, #D92B6B 0%, #B81D52 100%);
+  color: #FFFFFF;
+  border-radius: 9999px;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease, filter 180ms ease;
+}
+
+.btn-frangout-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #E13575 0%, #A31646 100%);
+  box-shadow: 0 6px 16px -4px rgba(184, 29, 82, 0.35);
+}
+
+.btn-frangout-primary:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+/* Secondary Frosted Blush Pill Button */
+.btn-frangout-secondary {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid #D98FA8;
+  color: #8A2846;
+  border-radius: 9999px;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.btn-frangout-secondary:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.dark .btn-frangout-secondary {
+  background: rgba(58, 22, 36, 0.65);
+  border-color: rgba(217, 143, 168, 0.45);
+  color: #FBCFE8;
+}
+
+.dark .btn-frangout-secondary:hover:not(:disabled) {
+  background: rgba(80, 30, 50, 0.85);
+}
+
+/* Onboarding Rose-Pink Vertical Fade (Screens 2-6) */
+.bg-frangout-onboarding {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 48%, #FCE4EC 72%, #F48FB1 90%, #E05282 100%);
+}
+
+.dark .bg-frangout-onboarding {
+  background: linear-gradient(180deg, #160A10 0%, #1F0D16 52%, #311221 78%, #4A172F 100%);
+}
+
+/* Inner App Blush-Rose Silk Background (Screens 7-14) */
+.bg-frangout-inner {
+  background: linear-gradient(160deg, #FDF2F5 0%, #F9DCE4 50%, #F4C4D2 100%);
+}
+
+.dark .bg-frangout-inner {
+  background: linear-gradient(160deg, #1A0C12 0%, #24101A 55%, #2D1320 100%);
+}
+
+/* Active Selected Chip */
+.chip-frangout-selected {
+  background: linear-gradient(135deg, #D92B6B 0%, #B81D52 100%);
+  border-color: transparent;
+  color: #FFFFFF;
+}
+
+/* Crimson-Magenta Progress Fill */
+.bg-frangout-gradient {
+  background: linear-gradient(135deg, #D92B6B 0%, #B81D52 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
